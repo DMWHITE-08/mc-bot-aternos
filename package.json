@@ -1,0 +1,30 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.0.0",
+  "description": "Advanced Minecraft AFK bot with anti-AFK detection and survival features",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "stop": "kill %1"
+  },
+  "keywords": [
+    "minecraft",
+    "bot",
+    "mineflayer",
+    "afk",
+    "aternos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.14.0",
+    "mineflayer-pathfinder": "^2.4.4",
+    "mineflayer-pvp": "^1.2.2",
+    "mineflayer-auto-eat": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
