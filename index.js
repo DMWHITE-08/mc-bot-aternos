@@ -487,4 +487,4 @@ log(`Server: ${SERVER_HOST}:${SERVER_PORT}`);
 log(`Username: ${BOT_USERNAME}`);
 log('═══════════════════════════════════');
 
-createBbot();
+createBot();
